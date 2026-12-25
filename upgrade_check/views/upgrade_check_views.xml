@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="upgrade_check_view_form" model="ir.ui.view">
+        <field name="name">upgrade.check.form</field>
+        <field name="model">upgrade.check</field>
+        <field name="arch" type="xml">
+            <form string="Upgrade Module List" create="false" edit="false" delete="false" duplicate="false">
+                <sheet>
+                    <h1>Upgrade Module List</h1>
+                    <div attrs="{'invisible': [('price_page', '!=', 'en')]}">
+                        <a href="https://moutarde.ch/odoo-module-check" target="_blank" rel="noopener noreferrer">Check your own modules before the upgrade</a>
+                    </div>
+                    <div attrs="{'invisible': [('price_page', '!=', 'fr')]}">
+                        <a href="https://moutarde.ch/verifier-modules-odoo" target="_blank" rel="noopener noreferrer">Check your own modules before the upgrade</a>
+                    </div>
+                    <div attrs="{'invisible': [('price_page', '!=', 'de')]}">
+                        <a href="https://moutarde.ch/de/odoo-module-pruefen" target="_blank" rel="noopener noreferrer">Check your own modules before the upgrade</a>
+                    </div>
+                    <p class="text-muted">This check runs on a page of Moutarde Digital SA, which opens in a new tab. Your browser reads the folder of your modules there; your code is not uploaded.</p>
+                    <group>
+                        <group>
+                            <field name="non_standard_count"/>
+                            <field name="lines_total"/>
+                            <field name="not_yet_count"/>
+                            <field name="ports_date"/>
+                        </group>
+                        <group>
+                            <field name="unknown_count"/>
+                            <field name="publisher_count"/>
+                            <field name="oca_count"/>
+                            <field name="standard_count"/>
+                        </group>
+                    </group>
+                    <div class="mb-2 o_upgrade_check">
+                        <div class="d-flex align-items-center mb-2">
+                            <a href="#" role="button" class="btn btn-primary o_upgrade_check_copy">Copy the list</a>
+                            <div class="d-none ms-2 ml-2 o_upgrade_check_copied" role="status">Copied</div>
+                            <div class="d-none ms-2 ml-2 o_upgrade_check_failed" role="status">The browser did not allow the copy. The list is selected: copy it with the keyboard.</div>
+                        </div>
+                        <field name="price_page" invisible="1"/>
+                        <div class="mb-2" attrs="{'invisible': [('price_page', '!=', 'en')]}">
+                            <a href="https://moutarde.ch/odoo-upgrade-price?utm_source=odoo-module&amp;utm_content=16.0" target="_blank" rel="noopener noreferrer">See the fixed upgrade price for this list</a>
+                        </div>
+                        <div class="mb-2" attrs="{'invisible': [('price_page', '!=', 'fr')]}">
+                            <a href="https://moutarde.ch/prix-mise-a-niveau-odoo?utm_source=odoo-module&amp;utm_content=16.0" target="_blank" rel="noopener noreferrer">See the fixed upgrade price for this list</a>
+                        </div>
+                        <div class="mb-2" attrs="{'invisible': [('price_page', '!=', 'de')]}">
+                            <a href="https://moutarde.ch/de/odoo-upgrade-preis?utm_source=odoo-module&amp;utm_content=16.0" target="_blank" rel="noopener noreferrer">See the fixed upgrade price for this list</a>
+                        </div>
+                        <p class="text-muted">This module itself sends nothing. The link to the price page opens a page of Moutarde Digital SA in a new tab. Its address carries only that you come from this module and the Odoo version of this server, never your list: you paste the list on that page yourself.</p>
+                        <div class="border rounded p-2 mb-3 o_upgrade_check_list" style="max-height: 10rem; overflow: auto;">
+                            <field name="module_list" nolabel="1"/>
+                        </div>
+                    </div>
+                    <notebook>
+                        <page string="Unknown or your own" name="unknown">
+                            <field name="unknown_ids" nolabel="1">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="author"/>
+                                    <field name="version"/>
+                                    <field name="lines_python" sum="Python"/>
+                                    <field name="lines_xml" sum="XML"/>
+                                    <field name="lines_js" sum="JavaScript"/>
+                                    <field name="lines_css" sum="CSS"/>
+                                    <field name="lines_total" sum="Lines"/>
+                                    <field name="note"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Other publishers" name="publisher">
+                            <field name="publisher_ids" nolabel="1">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="author"/>
+                                    <field name="version"/>
+                                    <field name="lines_python" sum="Python"/>
+                                    <field name="lines_xml" sum="XML"/>
+                                    <field name="lines_js" sum="JavaScript"/>
+                                    <field name="lines_css" sum="CSS"/>
+                                    <field name="lines_total" sum="Lines"/>
+                                    <field name="note"/>
+                                </tree>
+                            </field>
+                        </page>
+                        <page string="Odoo Community Association" name="oca">
+                            <field name="oca_ids" nolabel="1">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="author" optional="hide"/>
+                                    <field name="version"/>
+                                    <field name="port_status"/>
+                                    <field name="port_detail"/>
+                                    <field name="lines_python" sum="Python"/>
+                                    <field name="lines_xml" sum="XML"/>
+                                    <field name="lines_js" sum="JavaScript"/>
+                                    <field name="lines_css" sum="CSS"/>
+                                    <field name="lines_total" sum="Lines"/>
+                                    <field name="note"/>
+                                </tree>
+                            </field>
+                            <p class="text-muted">Odoo 20 says whether the module is published on pypi.org for that version, on the date above. Detail gives the new name under which it is published, the Odoo module that includes it, or the last version it is published for. "Not in the data" means that we have no information on the module.</p>
+                        </page>
+                        <page string="Standard Odoo" name="standard">
+                            <field name="standard_ids" nolabel="1">
+                                <tree>
+                                    <field name="name"/>
+                                    <field name="label"/>
+                                    <field name="author"/>
+                                    <field name="version"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                    <p class="text-muted">Lines of code are counted as Odoo's own command "odoo-bin cloc" counts them, without blank lines and comments. The groups follow the author, the folder and the manifest of each module. Upgrade Module List itself is not in the list.</p>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="upgrade_check_action" model="ir.actions.server">
+        <field name="name">Upgrade Module List</field>
+        <field name="model_id" ref="model_upgrade_check"/>
+        <field name="state">code</field>
+        <field name="code">action = model.action_open()</field>
+    </record>
+
+    <menuitem id="upgrade_check_menu_root" name="Upgrade Module List" sequence="490"
+              groups="base.group_system" web_icon="upgrade_check,static/description/icon.png"/>
+    <menuitem id="upgrade_check_menu_list" name="Module List" action="upgrade_check_action" sequence="10"
+              parent="upgrade_check_menu_root" groups="base.group_system"/>
+    <menuitem id="upgrade_check_menu_technical" name="Upgrade Module List" action="upgrade_check_action" sequence="200"
+              parent="base.menu_custom" groups="base.group_system"/>
+</odoo>
