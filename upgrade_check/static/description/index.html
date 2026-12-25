@@ -1,0 +1,39 @@
+<section class="container py-4">
+    <h1>Upgrade Module List</h1>
+    <p>The installed modules of your Odoo on one screen, to prepare an upgrade to Odoo 20: who publishes each module, how many lines of code the non-standard ones have, and which community modules are published for version 20.</p>
+    <img class="img-fluid border mb-3" src="main_screenshot.png" alt="Community modules with their status for Odoo 20: published, published under a new name, now part of Odoo, or not yet published"/>
+</section>
+
+<section class="container py-4">
+    <h2>What the screen shows</h2>
+    <ul>
+        <li>The complete list of installed modules, in four groups: standard Odoo, Odoo Community Association, other publishers, unknown or your own. Only Upgrade Module List itself is left out.</li>
+        <li>For each community module, its status for Odoo 20: published, published under a new name, now part of Odoo, or not yet published, with the last version it is published for.</li>
+        <li>For each non-standard module: author, installed version, and lines of Python, XML, JavaScript and CSS.</li>
+        <li>The totals, and one button that copies the list as text for a spreadsheet, an e-mail or a file.</li>
+    </ul>
+    <img class="img-fluid border" src="totals.png" alt="The totals and the button that copies the list"/>
+</section>
+
+<section class="container py-4">
+    <h2>Your data stays in your Odoo</h2>
+    <ul>
+        <li>The module sends nothing, and there is no form to fill in. The list leaves your Odoo only if you copy it. The screen has two links to pages of Moutarde Digital SA. They open only when you click them and never carry your list; the link to the price page also says that you come from this module and which Odoo version your server runs.</li>
+        <li>It reads the files of the installed modules to count lines. It does not run or change them.</li>
+        <li>It stores only the temporary records behind its own screen.</li>
+        <li>Only users with the Settings administration right can open it.</li>
+    </ul>
+</section>
+
+<section class="container py-4">
+    <h2>Where the figures come from</h2>
+    <p><strong>Odoo 20 status.</strong> The module contains a list of the community packages published on pypi.org for Odoo 14 to 20, read on 25 December 2026. The date is shown on the screen. New packages appear every week, so check a module that is not yet published before you decide. A module that the list does not know is shown as "Not in the data". Modules of other publishers are not checked.</p>
+    <p><strong>Lines of code.</strong> Counted as Odoo's own command "odoo-bin cloc" counts them: Python, XML, JavaScript, CSS and SCSS, without blank lines and comments. The manifest, tests, static/lib, migration scripts and demo data are left out. On Odoo 14.0 that command does not count CSS and SCSS. A module without a folder on the server, such as Studio customisations, is listed but not counted.</p>
+    <p><strong>Groups.</strong> Decided from the author, the folder and the manifest of each module. An author the module does not recognise goes to "unknown or your own".</p>
+</section>
+
+<section class="container py-4">
+    <h2>Use and requirements</h2>
+    <p>Open Upgrade Module List from the home menu, or from Settings, Technical in developer mode. The screen is in English, French and German. The module depends on base and web only, and needs an Odoo where you can add modules.</p>
+    <p>Made by Moutarde Digital SA, an Odoo integrator in Geneva, Switzerland.</p>
+</section>
