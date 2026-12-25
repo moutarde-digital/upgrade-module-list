@@ -1,0 +1,333 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* upgrade_check
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-12-25 16:53+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__author
+msgid "Author"
+msgstr "Autor"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__lines_css
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "CSS"
+msgstr "CSS"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__check_id
+msgid "Check"
+msgstr "Prüfung"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Check your own modules before the upgrade"
+msgstr "Eigene Module vor dem Upgrade prüfen"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__not_yet_count
+msgid "Community modules not yet published for Odoo 20"
+msgstr "Community-Module, noch nicht für Odoo 20 veröffentlicht"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__ports_date
+msgid "Community packages on pypi.org, read on"
+msgstr "Community-Pakete auf pypi.org, gelesen am"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Copied"
+msgstr "Kopiert"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Copy the list"
+msgstr "Liste kopieren"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__create_uid
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__create_uid
+msgid "Created by"
+msgstr "Erstellt von"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__create_date
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__create_date
+msgid "Created on"
+msgstr "Erstellt am"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__port_detail
+msgid "Detail"
+msgstr "Detail"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__display_name
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__display_name
+msgid "Display Name"
+msgstr "Anzeigename"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check__price_page__en
+msgid "English"
+msgstr "Englisch"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check__price_page__fr
+msgid "French"
+msgstr "Französisch"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check__price_page__de
+msgid "German"
+msgstr "Deutsch"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__id
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__id
+msgid "ID"
+msgstr "ID"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__version
+msgid "Installed Version"
+msgstr "Installierte Version"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__lines_js
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__kind
+msgid "Kind"
+msgstr "Gruppe"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__price_page
+msgid "Language of the pages"
+msgstr "Sprache der Seiten"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__write_uid
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__write_uid
+msgid "Last Updated by"
+msgstr "Zuletzt aktualisiert von"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__write_date
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__write_date
+msgid "Last Updated on"
+msgstr "Zuletzt aktualisiert am"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__line_ids
+msgid "Line"
+msgstr "Zeile"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__lines_total
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Lines"
+msgstr "Zeilen"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Lines of code are counted as Odoo's own command \"odoo-bin cloc\" counts them, without blank lines and comments. The groups follow the author, the folder and the manifest of each module. Upgrade Module List itself is not in the list."
+msgstr "Codezeilen werden so gezählt wie mit dem Odoo-Befehl «odoo-bin cloc», ohne Leerzeilen und Kommentare. Die Gruppen richten sich nach Autor, Ordner und Manifest jedes Moduls. Upgrade Module List selbst steht nicht in der Liste."
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__lines_total
+msgid "Lines of code in these modules"
+msgstr "Codezeilen in diesen Modulen"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__module_list
+msgid "List"
+msgstr "Liste"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__label
+msgid "Module"
+msgstr "Modul"
+
+#. module: upgrade_check
+#: model:ir.ui.menu,name:upgrade_check.upgrade_check_menu_list
+msgid "Module List"
+msgstr "Modulliste"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__name
+msgid "Name"
+msgstr "Name"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__note__no_folder
+msgid "No folder on disk, not counted"
+msgstr "Kein Ordner auf der Festplatte, nicht gezählt"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__non_standard_count
+msgid "Non-standard modules"
+msgstr "Module ausserhalb des Standards"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__port_status__no_data
+msgid "Not in the data"
+msgstr "Nicht in den Daten"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__port_status__not_yet
+msgid "Not yet published"
+msgstr "Noch nicht veröffentlicht"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__note
+msgid "Note"
+msgstr "Hinweis"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__port_status__in_odoo
+msgid "Now part of Odoo"
+msgstr "Jetzt Teil von Odoo"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__oca_ids
+msgid "Oca"
+msgstr "OCA"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__port_status
+msgid "Odoo 20"
+msgstr "Odoo 20"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Odoo 20 says whether the module is published on pypi.org for that version, on the date above. Detail gives the new name under which it is published, the Odoo module that includes it, or the last version it is published for. \"Not in the data\" means that we have no information on the module."
+msgstr "Odoo 20 zeigt, ob das Modul am oben genannten Datum auf pypi.org für diese Version veröffentlicht war. Detail nennt den neuen Namen, unter dem es veröffentlicht ist, das Odoo-Modul, das es enthält, oder die letzte veröffentlichte Version. «Nicht in den Daten» heisst, dass wir keine Angaben zu diesem Modul haben."
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__oca_count
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__kind__oca
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Odoo Community Association"
+msgstr "Odoo Community Association"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__publisher_count
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__kind__publisher
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Other publishers"
+msgstr "Andere Anbieter"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__port_status__published
+msgid "Published"
+msgstr "Veröffentlicht"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__publisher_ids
+msgid "Publisher"
+msgstr "Anbieter"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__lines_python
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Python"
+msgstr "Python"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__port_status__renamed
+msgid "Renamed"
+msgstr "Umbenannt"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "See the fixed upgrade price for this list"
+msgstr "Fixpreis des Upgrades für diese Liste ansehen"
+
+#. module: upgrade_check
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__note__uncounted
+msgid "Some files could not be counted"
+msgstr "Einige Dateien konnten nicht gezählt werden"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__standard_ids
+msgid "Standard"
+msgstr "Standard"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__standard_count
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__kind__standard
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Standard Odoo"
+msgstr "Odoo-Standard"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__state
+msgid "Status"
+msgstr "Status"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__name
+msgid "Technical Name"
+msgstr "Technischer Name"
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "The browser did not allow the copy. The list is selected: copy it with the keyboard."
+msgstr "Der Browser hat das Kopieren nicht zugelassen. Die Liste ist markiert: Kopieren Sie sie mit der Tastatur."
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "This check runs on a page of Moutarde Digital SA, which opens in a new tab. Your browser reads the folder of your modules there; your code is not uploaded."
+msgstr "Diese Prüfung läuft auf einer Seite der Moutarde Digital SA, die sich in einem neuen Tab öffnet. Ihr Browser liest dort den Ordner Ihrer Module; Ihr Code wird nicht hochgeladen."
+
+#. module: upgrade_check
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "This module itself sends nothing. The link to the price page opens a page of Moutarde Digital SA in a new tab. Its address carries only that you come from this module and the Odoo version of this server, never your list: you paste the list on that page yourself."
+msgstr "Dieses Modul selbst sendet nichts. Der Link zur Preisseite öffnet eine Seite der Moutarde Digital SA in einem neuen Tab. Die Adresse der Seite enthält nur die Angabe, dass Sie von diesem Modul kommen, und die Odoo-Version dieses Servers, nie Ihre Liste: Sie fügen die Liste selbst auf dieser Seite ein."
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__unknown_ids
+msgid "Unknown"
+msgstr "Unbekannt"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check__unknown_count
+#: model:ir.model.fields.selection,name:upgrade_check.selection__upgrade_check_line__kind__unknown
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Unknown or your own"
+msgstr "Unbekannt oder eigene"
+
+#. module: upgrade_check
+#: model:ir.actions.server,name:upgrade_check.upgrade_check_action
+#: model:ir.model,name:upgrade_check.model_upgrade_check
+#: model:ir.ui.menu,name:upgrade_check.upgrade_check_menu_root
+#: model:ir.ui.menu,name:upgrade_check.upgrade_check_menu_technical
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "Upgrade Module List"
+msgstr "Upgrade Module List"
+
+#. module: upgrade_check
+#: model:ir.model,name:upgrade_check.model_upgrade_check_line
+msgid "Upgrade Module List Line"
+msgstr "Zeile von Upgrade Module List"
+
+#. module: upgrade_check
+#: model:ir.model.fields,field_description:upgrade_check.field_upgrade_check_line__lines_xml
+#: model_terms:ir.ui.view,arch_db:upgrade_check.upgrade_check_view_form
+msgid "XML"
+msgstr "XML"

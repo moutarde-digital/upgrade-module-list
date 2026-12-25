@@ -1,0 +1,3 @@
+id,name,model_id,group_id/id,operation,domain
+access_upgrade_check,upgrade.check,upgrade.check,base.group_system,cru,
+access_upgrade_check_line,upgrade.check.line,upgrade.check.line,base.group_system,cru,
